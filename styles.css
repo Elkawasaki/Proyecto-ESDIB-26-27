@@ -1,0 +1,79 @@
+/*La fuente todos los textos (Inter)*/
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/*index*/
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffcc00;
+}
+
+.navbar {
+    background-color: #333;
+}
+
+div.navbar ul li {
+    display: inline-block;
+    font-size: 28px;
+    margin: 10px;
+}
+
+.inicio {
+    display: inline-block;
+    color:#00ffff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.inicio:hover {
+    color: #008080;
+}
+
+/*auxilios*/
+.banner {
+    background-color: #00ffff;
+    padding: 10px;
+}
+
+.banner h1 {
+    font-weight: bold;
+    color: #000000;
+    font-size: 36px;
+    margin-left: 5%;
+    margin-top: 5%;
+    text-align: left;
+}
+
+.banner p {
+    color: #000000;
+    font-size: 16px;
+    margin-left: 5%;
+    text-align: left;
+}
+
+.tel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 5%;
+    margin-top: 5%;
+    border: 2px solid #333;
+    border-radius: 100px;
+}
+
+.tel p {
+    margin-left: 10px;
+}
+
+.tel a {
+    text-align: center;
+    padding: 10px 40px 10px 10px;
+    background-color: #333;
+    margin-right: 10px;
+    border-radius: 100px;
+}
