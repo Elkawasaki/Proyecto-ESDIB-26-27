@@ -71,36 +71,40 @@
             </section>
 
 
-            <section id="tiempo">
-    <div id="ubicacion">
-        <p>Es Secar de la Real, Palma<br>Código Postal</p>
-        <button>Municipio</button>
-    </div>
+            <section id="tiempo" data-latitude="39.635" data-longitude="2.627">
+                <div id="ubicacion">
+                    <p>Es Secar de la Real, Palma<br>Código Postal</p>
+                    <button>Municipio</button>
+                </div>
 
-    <div id="temperatura">
-        <div>
-            <p id="grados">35°</p>
-            <p id="minmax">↑36° ↓25°</p>
-        </div>
-        <div class="sol-mini" role="img" aria-label="Solecito pidiendo el 112"></div>
-    </div>
+                <div id="temperatura">
+                    <div>
+                        <p id="grados" aria-live="polite">--°</p>
+                        <p id="minmax">↑--° ↓--°</p>
+                    </div>
+                    <div class="sol-mini" role="img" aria-label="Solecito pidiendo el 112"></div>
+                </div>
 
-    <div id="grafica">
-        <div style="--alto: 3rem"><span>19°</span><i></i><time>08h</time></div>
-        <div style="--alto: 1.8rem"><span>5°</span><i></i><time>12h</time></div>
-        <div style="--alto: 4.4rem"><span>23°</span><i></i><time>16h</time></div>
-        <div style="--alto: 2.6rem"><span>17°</span><i></i><time>20h</time></div>
-        <div style="--alto: 1.8rem"><span>5°</span><i></i><time>00h</time></div>
-        <div style="--alto: 2.6rem"><span>19°</span><i></i><time>04h</time></div>
-    </div>
+                <div id="grafica" aria-label="Previsión de temperatura para las próximas horas">
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                    <div style="--alto: 1rem"><span>--°</span><i></i><time>--h</time></div>
+                </div>
 
-    <hr>
+                <hr>
 
-    <div id="sol">
-        <div><span class="icono puesta"></span> 21:34</div>
-        <div><span class="icono salida"></span> 07:23</div>
-    </div>
-</section>
+                <div id="sol">
+                    <div><span class="icono puesta" aria-hidden="true"></span><time id="puesta">--:--</time></div>
+                    <div><span class="icono salida" aria-hidden="true"></span><time id="salida">--:--</time></div>
+                </div>
+                <p id="weather-status" role="status" aria-live="polite">
+                    <span id="weather-updated">Consultando el tiempo...</span> ·
+                    Datos de <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+                </p>
+            </section>
 
 
             <section id="actividades">
@@ -192,5 +196,6 @@
     </div>
 </footer>
     </div>
+    <script src="app.js" defer></script>
 </body>
 </html>
