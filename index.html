@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freskit</title>
+   
+    <link rel="stylesheet" href="modern-normalize.css">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://use.typekit.net/onc8qvd.css">
+</head>
+
+<body>
+    <div id="contenedor">
+
+        <header>
+            <button aria-label="Abrir menú">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+
+            <!-- Solo escritorio -->
+            <img class="logo-header" src="logotipofreskit.svg" alt="Freskit">
+            <nav class="menu-escritorio" aria-label="Principal">
+                <a href="#">Refrescarse</a>
+                <a href="#">Enterarse</a>
+                <a href="#">Comunicarse</a>
+                <a href="auxilios.html">Ayudarse</a>
+            </nav>
+
+            <div id="iconos">
+                <button aria-label="Buscar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+                </button>
+                <button aria-label="Mi cuenta">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4.5 20c1-4 4-5.5 7.500-5.500s6.500 1.500 7.500 5.500"/></svg>
+                </button>
+            </div>
+        </header>
+
+        <main>
+
+            <section id="hero">
+                <div class="sol-cara" aria-hidden="true"></div>
+                <a class="termometro" href="#tiempo" aria-label="Ir al tiempo de hoy"></a>
+                <h1>VIVE<br>MÁS<br><del><img class="fresko" src="fresko_tachado_nuevo.png" alt="">FRESKO</del><br>FRESKIT*</h1>
+            </section>
+
+            <div class="franja">
+                <p class="marquesina">
+                    <span><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i></span>
+                    <span aria-hidden="true"><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i><i>@freskit</i><i>*</i></span>
+                </p>
+            </div>
+
+
+            <section id="ojo">
+
+                <h2>¡Échale un ojo...!</h2>
+                <div id="tarjetas">
+                    <a href="#" class="tarjeta">
+                        Entérate<br>de lo<br>último
+                    </a>
+                    <a href="#" class="tarjeta">
+                        Sombra<br>cerca<br>de ti
+                    </a>
+                    <a href="#" class="tarjeta">
+                        Lo que<br>dicen<br>por ahí
+                    </a>
+                    <a href="#" class="tarjeta">
+                        Ayuda al<br> solete
+                    </a>
+                </div>
+            </section>
+
+
+            <section id="foro">
+                <h2>¡Descubre nuestro foro!</h2>
+                <p>Únete a la comunidad Freskit y habla con otros usuarios en el Freski-foro</p>
+            </section>
+
+
+            <section id="tiempo">
+                <div id="ubicacion">
+                    <button>Municipio</button>
+                </div>
+
+                <div id="temperatura">
+                    <div>
+                        <p id="grados">–°</p>
+                        <p id="minmax">↑–° ↓–°</p>
+                    </div>
+                    <div class="sol-mini" role="img" aria-label="Solecito pidiendo el 112"></div>
+                </div>
+
+                <div id="grafica">
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                    <div style="--alto: 0rem"><span>–°</span><i></i><time>–h</time></div>
+                </div>
+                <div style="text-align:center;margin-top:1rem;font-size:1rem"><button type="button" id="estado-tiempo" aria-live="polite" title="Actualizar temperatura" style="background:none;border:0;color:inherit;font:inherit;cursor:pointer">Consultando…</button> · <a href="https://open-meteo.com/" style="color:inherit">Open-Meteo</a></div>
+            </section>
+
+
+            <section id="actividades">
+                <article data-nota="4.6" data-votos="128"
+                         data-texto="Recorre el casco antiguo de Pollença a primera hora, cuando todavía no aprieta el calor. Busca la sombra de la plaza, cruza el Pont Romà y termina con un baño en la cala más cercana. Lleva agua y gorra.">
+                    <div class="foto"></div>
+                    <h3>paseo por Pollença</h3>
+
+                    <div class="etiquetas">
+                        <img src="boton_individual.png" alt="Individual">
+                        <img src="boton_airelibre.png" alt="Al aire libre">
+                    </div>
+
+                    <p>Un baño o un paseo temprano si el tiempo acompaña.</p>
+
+                    <a class="flecha-ficha" href="#" aria-label="Ver la actividad Paseo por Pollença"></a>
+                </article>
+                <article data-nota="4.3" data-votos="86"
+                         data-texto="Mezcla fruta de temporada con yogur o agua de coco, llena los moldes y déjalos reposar en el congelador unas cuatro horas. Una forma barata y muy fresquita de pasar la tarde sin salir de casa.">
+                    <div class="foto"></div>
+                    <h3>prepara<br>un polo casero</h3>
+
+                    <div class="etiquetas">
+                        <img src="boton_individual.png" alt="En grupo">
+                        <img src="boton_interior.png" alt="Interior">
+                    </div>
+
+                    <p>Solo necesitas unos ingredientes simples.</p>
+
+                    <a class="flecha-ficha" href="#" aria-label="Ver la actividad Prepara un polo casero"></a>
+                </article>
+                <article data-nota="4.8" data-votos="214"
+                         data-texto="Reserva una salida al amanecer y rema por la costa con paradas para bañarte. Lleva gorra, crema y agua suficiente: en el mar el sol pega más de lo que parece y no hay sombra por ningún lado.">
+                    <div class="foto"></div>
+                    <h3>ruta en kayak</h3>
+
+                    <div class="etiquetas">
+                        <img src="boton_engrupo.png" alt="Pollença">
+                        <img src="boton_airelibre.png" alt="Al aire libre">
+                    </div>
+
+                    <p>Plan freskito con tus amigos aventureros.</p>
+
+                    <a class="flecha-ficha" href="#" aria-label="Ver la actividad Ruta en kayak"></a>
+                </article>
+            </section>
+
+
+            <section id="mitos">
+                <img class="ilustracion-mito" id="sol-mitos"
+                     src="sol_mitos1.svg" alt="Solecito de Freskit" data-escala="0.9" data-x="0" data-y="10">
+
+                <h2>3 MITOS<br>1 VERDAD</h2>
+
+                <div class="mito" role="button" tabindex="0" aria-pressed="false"
+                     data-sol="sol_mitos1.svg" data-alt="Solecito apuntando" data-escala="0.9" data-x="0" data-y="10">
+                    <p>Si no estás al sol, no te puede dar un golpe de calor</p>
+                </div>
+                <div class="mito" role="button" tabindex="0" aria-pressed="false"
+                     data-sol="sol_mitos2.svg" data-alt="Solecito apuntando" data-escala="1.22" data-x="0" data-y="80">
+                    <p>Con ventilador la habitación se enfría</p>
+                </div>
+                <div class="mito" role="button" tabindex="0" aria-pressed="false"
+                     data-sol="sol_mitos3.svg" data-alt="Solecito riéndose" data-escala="1.35" data-x="0" data-y="100">
+                    <p>Una cerveza fría es perfecta para hidratarse</p>
+                </div>
+                <div class="mito" role="button" tabindex="0" aria-pressed="false"
+                     data-sol="sol_mitos4.svg" data-alt="Solete estirado" data-escala="1.8" data-x="-20" data-y="190">
+                    <p>Un ratito en el coche con la ventanilla abierta no pasa nada</p>
+                </div>
+
+                <button class="boton-mitos" id="mitos-siguiente" type="button" disabled>Siguiente</button>
+                <p class="sr-only" id="mitos-aviso" aria-live="polite"></p>
+            </section>
+
+
+            <section id="about">
+                <h2>About Freskit</h2>
+                <p>Freskit nace para ayudarte a plantar cara al calor sin renunciar al verano. Te traemos alternativas frescas para disfrutar de Mallorca y te contamos, sin rollos, qué está pasando con el clima de nuestra isla.</p>
+                <ul id="valores">
+                    <li><span class="icono"></span>Frescura</li>
+                    <li><span class="icono"></span>Consciencia</li>
+                    <li><span class="icono"></span>Comunidad</li>
+                    <li><span class="icono"></span>Cercanía</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-cabecera">
+                <img class="logo" src="logotipofreskit.svg" alt="Freskit">
+                <p class="copyright">©2026 Freskit</p>
+            </div>
+
+            <div id="enlaces">
+                <nav aria-label="Contacto">
+                    <h3>Contacto</h3>
+                    <ul class="redes">
+                        <li><a href="#"><img src="logox.svg" alt="X"></a></li>
+                        <li><a href="#"><img src="logoinstagram.svg" alt="Instagram"></a></li>
+                        <li><a href="#"><img src="logowhatsapp.svg" alt="WhatsApp"></a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Menú">
+                    <h3>Menú</h3>
+                    <ul>
+                        <li><a href="#">Refrescarse</a></li>
+                        <li><a href="#">Enterarse</a></li>
+                        <li><a href="#">Comunicarse</a></li>
+                        <li><a href="#">Ayudarse</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Condiciones legales">
+                    <h3>Condiciones legales</h3>
+                    <ul>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                        <li><a href="#">Condiciones Generales</a></li>
+                        <li><a href="#">Configuración de cookies</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ============ PANTALLA DE DETALLE: MUNICIPIO (móvil y escritorio) ============ -->
+    <dialog id="dlg-municipio" class="pantalla" aria-labelledby="dlg-municipio-titulo">
+        <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+
+        <div class="pantalla-contenido">
+            <h2 id="dlg-municipio-titulo">Elige tu municipio</h2>
+
+            <label class="buscador">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+                <input type="search" id="buscar-municipio" placeholder="Busca tu municipio" autocomplete="off" aria-label="Buscar municipio">
+            </label>
+
+            <p class="subtitulo">Municipios más comunes</p>
+            <ul id="lista-municipios">
+                <li><button type="button" aria-pressed="false">Palma</button></li>
+                <li><button type="button" aria-pressed="false">Calvià</button></li>
+                <li><button type="button" aria-pressed="false">Manacor</button></li>
+                <li><button type="button" aria-pressed="false">Llucmajor</button></li>
+                <li><button type="button" aria-pressed="false">Marratxí</button></li>
+                <li><button type="button" aria-pressed="false">Inca</button></li>
+                <li><button type="button" aria-pressed="false">Alcúdia</button></li>
+                <li><button type="button" aria-pressed="false">Pollença</button></li>
+                <li><button type="button" aria-pressed="false">Sóller</button></li>
+                <li><button type="button" aria-pressed="false">Andratx</button></li>
+                <li><button type="button" aria-pressed="false">Felanitx</button></li>
+                <li><button type="button" aria-pressed="false">Santanyí</button></li>
+                <li><button type="button" aria-pressed="false">Eivissa</button></li>
+                <li><button type="button" aria-pressed="false">Maó</button></li>
+                <li><button type="button" aria-pressed="false">Ciutadella</button></li>
+            </ul>
+            <p id="sin-resultados" class="subtitulo" hidden>No encontramos ese municipio. Prueba con otro nombre.</p>
+
+            <button class="cta" id="municipio-siguiente" type="button" disabled>Siguiente</button>
+        </div>
+    </dialog>
+
+    <!-- ============ PANTALLA DE DETALLE: ACTIVIDAD (móvil y escritorio) ============ -->
+    <dialog id="dlg-actividad" class="detalle-actividad" aria-labelledby="dlg-act-titulo">
+        <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+
+        <div class="foto-detalle" id="dlg-act-foto"></div>
+
+        <div class="detalle-cuerpo">
+            <h2 id="dlg-act-titulo"></h2>
+            <div class="etiquetas" id="dlg-act-etiquetas"></div>
+            <p class="valoracion">
+                <span class="estrellas" id="dlg-act-estrellas" role="img">★★★★★</span>
+                <span id="dlg-act-nota"></span>
+            </p>
+            <p class="texto-detalle" id="dlg-act-texto"></p>
+            <button class="cta" id="dlg-act-mas" type="button">Descubre más</button>
+        </div>
+    </dialog>
+
+
+    <script>
+    const esEscritorio = () => matchMedia("(min-width: 850px)").matches;
+
+    /* Todos los botones de cerrar */
+    document.querySelectorAll("[data-cerrar]").forEach(b => {
+        b.addEventListener("click", () => b.closest("dialog").close());
+    });
+
+
+    /* ================= MITOS: trivia ================= */
+
+    /* 👉 AQUÍ ENLAZAS LOS DOS SOLES DEL RESULTADO
+       (escala, x e y funcionan igual que en los otros soles) */
+    const SOL_RESULTADO = {
+        acierto: {src: "sol_mitos3.svg", alt: "Solecito contento", escala: 1, x: 0, y: 0},
+        fallo:   {src: "sol_mitos4.svg",   alt: "Solecito triste",   escala: 1, x: 0, y: 0}
+    };
+
+    /* Rondas: 4 frases por ronda. "correcta" es la posición de la verdad (0 = primera ... 3 = última).
+       La ronda 1 es la que ya está escrita en el HTML. Puedes añadir todas las rondas que quieras. */
+    const RONDAS = [
+        {textos: null, correcta: 1},
+        {
+            textos: [
+                "Beber agua muy fría es lo mejor para refrescarse",
+                "Si no tienes sed, no necesitas beber agua",
+                "Las persianas bajadas durante el día no sirven de nada",
+                "La ropa clara y holgada ayuda a llevar mejor el calor"
+            ],
+            correcta: 3
+        },
+        {
+            textos: [
+                "Las horas centrales del día son las peores para estar al sol",
+                "Con el cielo nublado no te puedes quemar",
+                "El protector solar solo hace falta en la playa",
+                "Si ya estás bronceado, no necesitas crema"
+            ],
+            correcta: 0
+        }
+    ];
+
+    const sol = document.getElementById("sol-mitos");
+    const seccionMitos = document.getElementById("mitos");
+    const mitos = [...document.querySelectorAll("#mitos .mito")];
+    const btnMitos = document.getElementById("mitos-siguiente");
+    const avisoMitos = document.getElementById("mitos-aviso");
+
+    let ronda = 0;
+    let seleccionada = null;
+    let fase = "elegir";                      // "elegir" o "resultado"
+
+    RONDAS[0].textos = mitos.map(m => m.querySelector("p").textContent);
+    seccionMitos.dataset.estado = fase;
+
+    // Soles: el inicial y el de cada tarjeta
+    const solInicial = {src: sol.getAttribute("src"), alt: sol.alt, escala: sol.dataset.escala, x: sol.dataset.x, y: sol.dataset.y};
+
+    function ponerSol(d) {
+        sol.src = d.src;
+        sol.alt = d.alt;
+        sol.style.setProperty("--escala", d.escala || 1);
+        sol.style.setProperty("--x", (d.x || 0) + "px");
+        sol.style.setProperty("--y", (d.y || 0) + "px");
+    }
+
+    function solDe(m) {
+        ponerSol({src: m.dataset.sol, alt: m.dataset.alt, escala: m.dataset.escala, x: m.dataset.x, y: m.dataset.y});
+    }
+
+    ponerSol(solInicial);
+
+    // Precarga para que no parpadee al cambiar
+    mitos.forEach(m => { new Image().src = m.dataset.sol; });
+    Object.values(SOL_RESULTADO).forEach(s => { new Image().src = s.src; });
+
+    // Elegir una tarjeta (clic o teclado): se queda marcada
+    function seleccionar(m) {
+        if (fase !== "elegir") return;
+        seleccionada = m;
+        mitos.forEach(x => {
+            const activo = (x === m);
+            x.classList.toggle("activo", activo);
+            x.setAttribute("aria-pressed", activo);
+        });
+        solDe(m);
+        btnMitos.disabled = false;
+    }
+
+    // "Siguiente": comprueba la respuesta
+    function comprobar() {
+        const acierto = mitos.indexOf(seleccionada) === RONDAS[ronda].correcta;
+        seleccionada.classList.add(acierto ? "correcta" : "incorrecta");
+        ponerSol(SOL_RESULTADO[acierto ? "acierto" : "fallo"]);
+        fase = "resultado";
+        seccionMitos.dataset.estado = fase;
+        btnMitos.textContent = "Otra ronda";
+        avisoMitos.textContent = acierto ? "¡Correcto!" : "Incorrecto.";
+    }
+
+    // "Otra ronda": nuevas frases y vuelta a empezar
+    function otraRonda() {
+        ronda = (ronda + 1) % RONDAS.length;
+        mitos.forEach((m, i) => {
+            m.querySelector("p").textContent = RONDAS[ronda].textos[i];
+            m.classList.remove("activo", "correcta", "incorrecta");
+            m.setAttribute("aria-pressed", "false");
+        });
+        seleccionada = null;
+        fase = "elegir";
+        seccionMitos.dataset.estado = fase;
+        ponerSol(solInicial);
+        btnMitos.textContent = "Siguiente";
+        btnMitos.disabled = true;
+        avisoMitos.textContent = "";
+    }
+
+    btnMitos.addEventListener("click", () => {
+        if (fase === "elegir") { if (seleccionada) comprobar(); }
+        else otraRonda();
+    });
+
+    mitos.forEach(m => {
+        m.addEventListener("click", () => seleccionar(m));
+        // En escritorio, al pasar el ratón (o enfocar con el teclado) el sol cambia sin hacer clic
+        m.addEventListener("mouseenter", () => { if (esEscritorio() && fase === "elegir") solDe(m); });
+        m.addEventListener("mouseleave", () => { if (esEscritorio() && fase === "elegir" && seleccionada) solDe(seleccionada); });
+        m.addEventListener("focus", () => { if (esEscritorio() && fase === "elegir") solDe(m); });
+        m.addEventListener("keydown", e => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                seleccionar(m);
+            }
+        });
+    });
+
+
+    /* ================= MUNICIPIO ================= */
+    const dlgMun = document.getElementById("dlg-municipio");
+    const btnMun = document.querySelector("#ubicacion button");
+    const buscador = document.getElementById("buscar-municipio");
+    const itemsMun = [...document.querySelectorAll("#lista-municipios li")];
+    const sinResultados = document.getElementById("sin-resultados");
+    const btnSiguiente = document.getElementById("municipio-siguiente");
+    let municipioElegido = null;
+
+    // Tiempo actual y previsión en hora local de Baleares
+    const coordenadas = {
+        Palma: [39.57, 2.65], Calvià: [39.566, 2.507], Manacor: [39.57, 3.21],
+        Llucmajor: [39.49, 2.89], Marratxí: [39.62, 2.73], Inca: [39.72, 2.91],
+        Alcúdia: [39.85, 3.12], Pollença: [39.88, 3.02], Sóller: [39.77, 2.715],
+        Andratx: [39.575, 2.42], Felanitx: [39.47, 3.15], Santanyí: [39.355, 3.13],
+        Eivissa: [38.91, 1.43], Maó: [39.89, 4.265], Ciutadella: [40.0, 3.84]
+    };
+    const grados = document.getElementById("grados");
+    const extremos = document.getElementById("minmax");
+    const estadoTiempo = document.getElementById("estado-tiempo");
+    const barras = [...document.querySelectorAll("#grafica div")];
+    let consulta;
+
+    function limpiarTiempo() {
+        grados.textContent = "–°";
+        extremos.textContent = "↑–° ↓–°";
+        barras.forEach(b => {
+            b.querySelector("span").textContent = "–°";
+            b.querySelector("time").textContent = "–h";
+            b.style.setProperty("--alto", "0rem");
+        });
+    }
+
+    async function actualizarTiempo(municipio = btnMun.textContent) {
+        consulta?.abort();
+        const controlador = new AbortController();
+        consulta = controlador;
+        const limite = setTimeout(() => controlador.abort(), 12000);
+        if (btnMun.textContent !== municipio) {
+            btnMun.textContent = municipio;
+            limpiarTiempo();
+            estadoTiempo.textContent = "Consultando…";
+        }
+        try {
+            const [latitude, longitude] = coordenadas[municipio];
+            const parametros = new URLSearchParams({
+                latitude, longitude, timezone: "Europe/Madrid", forecast_days: 2,
+                current: "temperature_2m", hourly: "temperature_2m",
+                daily: "temperature_2m_max,temperature_2m_min"
+            });
+            const respuesta = await fetch("https://api.open-meteo.com/v1/forecast?" + parametros,
+                {signal: controlador.signal, cache: "no-store"});
+            if (!respuesta.ok) throw new Error(respuesta.status);
+            const {current, hourly, daily} = await respuesta.json();
+            if (consulta !== controlador) return;
+
+            // Seis franjas de cuatro horas a partir de la hora actual.
+            const inicio = hourly.time.indexOf(current.time.slice(0, 13) + ":00");
+            const indices = barras.map((_, i) => inicio + i * 4);
+            const valores = indices.map(i => hourly.temperature_2m[i]);
+            const maxima = daily.temperature_2m_max[0];
+            const minima = daily.temperature_2m_min[0];
+            if (inicio < 0 || ![current.temperature_2m, maxima, minima, ...valores].every(Number.isFinite))
+                throw new Error("Previsión incompleta");
+
+            const formato = t => Math.round(t) + "°";
+            grados.textContent = formato(current.temperature_2m);
+            extremos.textContent = "↑" + formato(maxima) + " ↓" + formato(minima);
+            const base = Math.min(...valores);
+            const rango = Math.max(1, Math.max(...valores) - base);
+            barras.forEach((barra, i) => {
+                const hora = hourly.time[indices[i]];
+                const etiqueta = barra.querySelector("time");
+                etiqueta.dateTime = hora;
+                etiqueta.textContent = hora.slice(11, 13) + "h";
+                barra.querySelector("span").textContent = formato(valores[i]);
+                barra.style.setProperty("--alto", (1.8 + 2.6 * (valores[i] - base) / rango) + "rem");
+            });
+            estadoTiempo.textContent = "Datos de las " + current.time.slice(11, 16) + " · °C";
+        } catch (error) {
+            if (consulta !== controlador) return;
+            limpiarTiempo();
+            estadoTiempo.textContent = "Sin datos. Reintentar";
+        } finally {
+            clearTimeout(limite);
+        }
+    }
+
+    estadoTiempo.addEventListener("click", () => actualizarTiempo());
+    actualizarTiempo("Palma");
+    setInterval(() => actualizarTiempo(), 15 * 60 * 1000);
+    window.addEventListener("online", () => actualizarTiempo());
+
+
+    const normalizar = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+    function filtrar() {
+        const q = normalizar(buscador.value.trim());
+        let visibles = 0;
+        itemsMun.forEach(li => {
+            const coincide = normalizar(li.textContent).includes(q);
+            li.hidden = !coincide;
+            if (coincide) visibles++;
+        });
+        sinResultados.hidden = visibles > 0;
+    }
+
+    function elegirMunicipio(li) {
+        municipioElegido = li.textContent.trim();
+        itemsMun.forEach(x => x.firstElementChild.setAttribute("aria-pressed", x === li));
+        btnSiguiente.disabled = false;
+    }
+
+    btnMun.addEventListener("click", () => {
+        dlgMun.showModal();
+        buscador.focus();
+    });
+
+    buscador.addEventListener("input", filtrar);
+    buscador.addEventListener("keydown", e => {
+        if (e.key === "Enter") {
+            e.preventDefault();
+            const visibles = itemsMun.filter(li => !li.hidden);
+            if (visibles.length === 1) elegirMunicipio(visibles[0]);
+        }
+    });
+
+    itemsMun.forEach(li => li.firstElementChild.addEventListener("click", () => elegirMunicipio(li)));
+
+    btnSiguiente.addEventListener("click", () => {
+        if (!municipioElegido) return;
+        actualizarTiempo(municipioElegido);
+        dlgMun.close();
+    });
+
+    // Al cerrar (con X, Escape o Siguiente) se limpia la pantalla
+    dlgMun.addEventListener("close", () => {
+        buscador.value = "";
+        filtrar();
+        municipioElegido = null;
+        itemsMun.forEach(x => x.firstElementChild.setAttribute("aria-pressed", "false"));
+        btnSiguiente.disabled = true;
+    });
+
+
+    /* ================= ACTIVIDADES: pantalla de detalle ================= */
+    const dlgAct = document.getElementById("dlg-actividad");
+    const fichas = [...document.querySelectorAll("#actividades article")];
+    const actFoto = document.getElementById("dlg-act-foto");
+    const actTitulo = document.getElementById("dlg-act-titulo");
+    const actEtiquetas = document.getElementById("dlg-act-etiquetas");
+    const actEstrellas = document.getElementById("dlg-act-estrellas");
+    const actNota = document.getElementById("dlg-act-nota");
+    const actTexto = document.getElementById("dlg-act-texto");
+    const actMas = document.getElementById("dlg-act-mas");
+    let fichaActual = 0;
+
+    function abrirActividad(i) {
+        const f = fichas[i];
+        fichaActual = i;
+        actFoto.style.backgroundImage = getComputedStyle(f.querySelector(".foto")).backgroundImage;
+        actTitulo.innerHTML = f.querySelector("h3").innerHTML;
+        const etiquetas = f.querySelector(".etiquetas");
+        actEtiquetas.innerHTML = etiquetas ? etiquetas.innerHTML : "";
+        actEstrellas.style.setProperty("--nota", f.dataset.nota);
+        actEstrellas.setAttribute("aria-label", "Valoración: " + f.dataset.nota + " de 5");
+        actNota.textContent = f.dataset.nota + " · " + f.dataset.votos + " valoraciones";
+        actTexto.textContent = f.dataset.texto;
+        if (!dlgAct.open) dlgAct.showModal();
+    }
+
+    fichas.forEach((f, i) => {
+        f.addEventListener("click", e => {
+            e.preventDefault();            // la flecha es un enlace "#": evita saltar arriba
+            abrirActividad(i);
+        });
+    });
+
+    // "Descubre más": abre la siguiente actividad
+    actMas.addEventListener("click", () => abrirActividad((fichaActual + 1) % fichas.length));
+
+    // Clic fuera de la ficha (en el fondo oscuro) = cerrar
+    dlgAct.addEventListener("click", e => { if (e.target === dlgAct) dlgAct.close(); });
+    </script>
+
+</body>
+</html>
